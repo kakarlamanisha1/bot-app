@@ -1,0 +1,7 @@
+Flask
+Flask-SQLAlchemy
+Flask-CORS
+python-dotenv
+openai
+gunicorn
+psycopg2-binary
