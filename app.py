@@ -10,7 +10,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 app = Flask(__name__, static_folder=None)
-CORS(app, supports_credentials=True)
+CORS(app, origins=["https://bot-app-frontend.onrender.com"], supports_credentials=True)
 app.secret_key = os.getenv("FLASK_SECRET_KEY", "super-secret-key")
 
 # Use DATABASE_URL if provided, otherwise default to local sqlite
